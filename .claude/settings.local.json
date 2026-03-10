@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(npm run:*)",
+      "Bash(python:*)",
+      "Bash(pip list:*)",
+      "Bash(venv/Scripts/python.exe:*)",
+      "Bash(venv/Scripts/pip.exe install:*)",
+      "Bash(set PYTHONIOENCODING=utf-8:*)",
+      "Bash(curl:*)",
+      "mcp__ide__getDiagnostics",
+      "Bash(npm install:*)",
+      "Bash(taskkill:*)",
+      "Bash(node:*)",
+      "Bash(npx:*)",
+      "Bash(grep:*)"
+    ]
+  }
+}
